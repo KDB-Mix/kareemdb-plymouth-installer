@@ -47,6 +47,11 @@ if [[ ! -s "/usr/share/plymouth/themes/kareemdb_plymouth" ]]; then
     exit 1
 fi
 
+if [[ ! -s "/usr/share/plymouth/themes/kareemdb_plymouth/kareemdb_plymouth.plymouth" ]]; then
+    echo "Extract unsuccessful"
+    exit 1
+fi
+
 echo ""
 echo "Applying theme"
 echo ""
