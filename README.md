@@ -9,7 +9,7 @@ Made for linux
 ___
 ## How to install:
 
-Run the automatic installer: `curl -fsSL https://raw.githubusercontent.com/KDB-Mix/kareemdb-plymouth-installer/refs/heads/master/install.sh | bash`
+Run the automatic installer: `curl -fsSL https://raw.githubusercontent.com/KDB-Mix/kareemdb-plymouth-installer/refs/heads/master/install.sh | sudo bash`
 
 ___
 ## What the script does:
