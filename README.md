@@ -6,9 +6,9 @@ Made the animation form my logo with pixel composer
 
 Made for linux
 
-https://www.youtube.com/watch?v=jKMMpJviyOY
-
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0130a70c-290a-4534-a861-3a8eb6c169ae" />
+
+https://github.com/user-attachments/assets/25e62655-82b5-41c7-a98a-6fcf0f5ab536
 
 ___
 ## How to install:
