@@ -74,6 +74,7 @@ else
     exit 1
 fi
 
+echo ""
 echo "Don't forget to add \"quite splash\" options to your bootloader"
 echo ""
 echo "If any uncaught error happened, install manually, or forget it"
