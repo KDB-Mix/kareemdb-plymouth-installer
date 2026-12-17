@@ -23,3 +23,6 @@ ___
 - Downloads the theme
 - Applies the theme
 - Builds initramfs
+
+___
+**Note**: if you are on nix just get the theme from the repo and install it yourself in the script failed because idk how to use nix
