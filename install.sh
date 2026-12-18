@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
 if [[ $(id -u) -ne 0 ]];then
     echo "Please run the script as sudo"
@@ -21,7 +21,6 @@ elif command -v dnf >/dev/null 2>&1;then
     dnf install -y plymouth plymouth-system-theme tar curl
 else
     echo "Install tar, curl and plymouth if the script gave an error"
-    exit 1
 fi
 
 echo ""
